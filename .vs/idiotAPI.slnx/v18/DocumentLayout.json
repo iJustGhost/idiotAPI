@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\controllers\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\controllers\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|c:\\users\\ijustghost\\source\\repos\\idiotapi\\idiotapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A9E21DA-8336-ACE6-24C9-703BE6D40C27}|idiotAPI\\idiotAPI.csproj|solutionrelative:idiotapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "idiotAPI\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:04:36.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\BlogPost.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Models\\BlogPost.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\BlogPost.cs",
+              "RelativeToolTip": "idiotAPI\\Models\\BlogPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:02:47.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Messages.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\Messages.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Controllers\\Messages.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\Messages.cs",
+              "RelativeToolTip": "idiotAPI\\Controllers\\Messages.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA9wEMAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:49:04.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "idiotAPI\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:47:50.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\Message.cs",
+              "RelativeToolTip": "idiotAPI\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:46:56.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\Contact.cs",
+              "RelativeToolTip": "idiotAPI\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:46:18.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "idiotAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwC4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:30:51.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "idiotAPI\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:26:42.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Program.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Program.cs",
+              "RelativeToolTip": "idiotAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:22:21.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "idiotAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ijustghost\\source\\repos\\idiotAPI\\idiotAPI\\Models\\User.cs",
+              "RelativeToolTip": "idiotAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:15:41.941Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
